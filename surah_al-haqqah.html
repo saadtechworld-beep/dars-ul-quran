@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="سورۃ الحاقہ کا درس اور تشریح سنیں۔">
+        <meta name="keywords" content="Quran,Surah,Islamic,Audio,Text">
+        <meta name="author" content="Muhammad Saad">
+        <meta name="robots" content="index,follow">
+        <title>درس القرآن | سورۃ الحاقہ</title>
+        <link rel="icon" href="favicon.ico" type="image/x-icon">
+        <meta property="og:type" content="website">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta http-equiv="Content-Language" content="ur">
+        <meta property="og:description" content="Listen and read Surah Al-Haqqah from the Quran.">
+        <meta property="og:image" content="images/surah-al-haqqah.jpg">
+        <meta property="og:url" content="https://saadtechworld-beep.github.io/dars-ul-quran/surah-al-haqqah.html">
+        <link rel="canonical" href="https://saadtechworld-beep.github.io/dars-ul-quran/surah-al-haqqah.html">
+        <meta name="theme-color" content="#ffffff">
+        <meta name="color-scheme" content="light dark">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New&display=swap" rel="stylesheet">
+        <style>
+            nav {
+                background: #2e7d32;
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                padding: 10px;
+            }
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin: 8px 15px;
+                font-weight: bold;
+                font-size: 16px;
+            }
+            nav a:hover {
+                text-decoration: underline;
+                color: #c8e6c9;
+            }
+            :root { --base-font: 18px; }
+            body {       
+                font-family: 'Scheherazade New', serif;
+                background: #f4f4f9;
+                margin: 0; padding: 0;
+                line-height: 1.8; color: #111;
+                font-size: var(--base-font);
+                transition: background 0.3s ease, color 0.3s ease;
+            }
+            header {
+                background: linear-gradient(135deg, #4CAF50, #2E7D32);
+                color: white; text-align: center;
+                padding: 20px; font-size: 28px; font-weight: bold;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            }
+            .container { max-width: 900px; margin: 20px auto; padding: 20px; }
+            .note {
+                background: #fff8e1; border: 1px solid #fbc02d;
+                color: #5d4037; padding: 12px 16px; margin: 18px auto;
+                border-radius: 10px; text-align: center; line-height: 1.6;
+            }
+            .ayat-box {
+                background: #fff; border: 1px solid #ddd; padding: 20px;
+                margin-bottom: 25px; border-radius: 12px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            }
+            .ayat-range {
+                font-weight: bold; font-size: 20px; color: #2E7D32;
+                margin-bottom: 10px; text-align: center;
+                background: #f9f2ec; padding: 5px 10px; display: inline-block;
+                border-radius: 6px; min-width: 140px;
+            }
+            .bismillah {
+                text-align: center; font-size: 24px;
+                font-weight: bold; color: #444; margin: 15px 0;
+            }
+            .lesson {
+                padding: 15px; margin: 15px 0; border-radius: 10px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+                font-size: 20px; line-height: 1.8;
+            }
+            .lesson.old { background-color: #fff4e6; border-right: 5px solid #ff9800; }
+            .lesson.new { background-color: #e8f5e9; border-right: 5px solid #4caf50; }
+            audio { display: block; margin: 15px auto; width: 100%; border-radius: 8px; }
+            .nav { text-align: center; margin: 30px 0; }
+            .nav a {
+                text-decoration: none; color: white; background: #2E7D32;
+                padding: 10px 20px; border-radius: 8px; margin: 0 10px;
+                display: inline-block; transition: background 0.3s ease, transform 0.2s ease;
+            }
+            .nav a:hover { background: #4CAF50; transform: translateY(-2px); }
+            .controls { text-align: center; margin: 15px 0; }
+            .controls button {
+                background: #2E7D32; color: white; border: none;
+                padding: 6px 12px; border-radius: 6px; margin: 0 5px;
+                cursor: pointer;
+            }
+            body.dark-mode { background: #121212; color: #eaeaea; }
+            body.dark-mode .ayat-box { background: #1f1f1f; border-color: #333; }
+            body.dark-mode .lesson.old { background-color: #3a2e25; border-right: 5px solid #ff9800; }
+            body.dark-mode .lesson.new { background-color: #234a2e; border-right: 5px solid #4caf50; }
+            body.dark-mode header { background: linear-gradient(135deg,#388e3c,#1b5e20); }
+            body.dark-mode .ayat-range { background: #2c2c2c; color: #a5d6a7; }
+            body.dark-mode .note { background:#333; color:#fff8e1; }
+            .dark-toggle {
+                position: fixed; top: 15px; left: 15px;
+                background: #2E7D32; color: white; border: none;
+                padding: 8px 12px; border-radius: 6px; cursor: pointer;
+                z-index: 1000;
+            }
+            .dark-toggle:hover { background: #4CAF50; }
+            @media (max-width: 600px) {
+                header { font-size: 20px; padding: 12px; }
+                .ayat-range { font-size: 16px; min-width: auto; padding: 4px 8px; }
+                .bismillah { font-size: 18px; }
+                .lesson { font-size: 16px; padding: 10px; }
+                audio { width: 100%; }
+                .container { padding: 10px; }
+            }
+            @media (min-width: 601px) and (max-width: 900px) {
+                header { font-size: 24px; }
+                .ayat-range { font-size: 18px; }
+                .lesson { font-size: 18px; }
+            }
+            @media (min-width: 901px) {
+                header { font-size: 28px; }
+                .container { max-width: 900px; }
+            }
+        </style>
+        <link rel="icon" type="image/png" href="favicon.png">
+    </head>
+    <body>
+        <button class="dark-toggle" onclick="toggleDarkMode()">🌙 ڈارک موڈ</button>
+        <nav>
+            <a href="index.html">مرکزی صفحہ</a>
+            <a href="index.html#about">ویب سائٹ کے بارے میں</a>
+            <a href="index.html#surahs">سورۃ</a>
+            <a href="index.html#contact">رابطہ</a>
+        </nav>
+        <header>سُوۡرَةُ الحَاقَّة</header>
+        <div class="note">
+            <div style="display:inline-block; background:#e8f5e9; color:#1b5e20; padding:6px 12px; border-radius:8px; font-weight:700; margin-bottom:8px;">
+                تشریح: پشتو
+            </div>
+            🎧 آڈیو میں گزشتہ سبق کا مختصر خلاصہ اور نئے سبق کی تفصیل عربی آیات کے ساتھ شامل ہے۔
+        </div>
+        <div class="controls">
+            <button onclick="decreaseFont()">A-</button>
+            <button onclick="resetFont()">A</button>
+            <button onclick="increaseFont()">A+</button>
+        </div>
+        <div class="container">
+          <!-- Lesson 1: Ayat 1-10 -->
+<div class="ayat-box">
+    <h3 class="ayat-range">سورۃ الحاقہ آیات 1 تا 10</h3>
+    <p class="bismillah">أَعُوذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ</p>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">گزشتہ سبق</h3>
+        <p style="color: #555;">(سورۃ القلم آیات 41 تا 52)</p>
+        <p class="lesson old">أَمْ لَهُمْ شُرَكَآءُ فَلْيَأْتُوا۟ بِشُرَكَآئِهِمْ إِن كَانُوا۟ صَـٰدِقِينَ ٤١ يَوْمَ يُكْشَفُ عَن سَاقٍۢ وَيُدْعَوْنَ إِلَى ٱلسُّجُودِ فَلَا يَسْتَطِيعُونَ ٤٢ خَـٰشِعَةً أَبْصَـٰرُهُمْ تَرْهَقُهُمْ ذِلَّةٌۭ ۖ وَقَدْ كَانُوا۟ يُدْعَوْنَ إِلَى ٱلسُّجُودِ وَهُمْ سَـٰلِمُونَ ٤٣ فَذَرْنِى وَمَن يُكَذِّبُ بِهَـٰذَا ٱلْحَدِيثِ ۖ سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ ٤٤ وَأُمْلِى لَهُمْ ۚ إِنَّ كَيْدِى مَتِينٌ ٤٥ أَمْ تَسْـَٔلُهُمْ أَجْرًۭا فَهُم مِّن مَّغْرَمٍۢ مُّثْقَلُونَ ٤٦ أَمْ عِندَهُمُ ٱلْغَيْبُ فَهُمْ يَكْتُبُونَ ٤٧ فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تَكُن كَصَاحِبِ ٱلْحُوتِ إِذْ نَادَىٰ وَهُوَ مَكْظُومٌۭ ٤٨ لَّوْلَآ أَن تَدَٰرَكَهُۥ نِعْمَةٌۭ مِّن رَّبِّهِۦ لَنُبِذَ بِٱلْعَرَآءِ وَهُوَ مَذْمُومٌۭ ٤٩ فَٱجْتَبَـٰهُ رَبُّهُۥ فَجَعَلَهُۥ مِنَ ٱلصَّـٰلِحِينَ ٥٠ وَإِن يَكَادُ ٱلَّذِينَ كَفَرُوا۟ لَيُزْلِقُونَكَ بِأَبْصَـٰرِهِمْ لَمَّا سَمِعُوا۟ ٱلذِّكْرَ وَيَقُولُونَ إِنَّهُۥ لَمَجْنُونٌۭ ٥١ وَمَا هُوَ إِلَّا ذِكْرٌۭ لِّلْعَـٰلَمِينَ ٥٢</p>
+    </div>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">نیا سبق</h3>
+        <p class="lesson new">ٱلْحَآقَّةُ ١ مَا ٱلْحَآقَّةُ ٢ وَمَآ أَدْرَىٰكَ مَا ٱلْحَآقَّةُ ٣ كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ ٤ فَأَمَّا ثَمُودُ فَأُهْلِكُوا۟ بِٱلطَّاغِيَةِ ٥ وَأَمَّا عَادٌۭ فَأُهْلِكُوا۟ بِرِيحٍۢ صَرْصَرٍ عَاتِيَةٍۢ ٦ سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍۢ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومًۭا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍۢ ٧ فَهَلْ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٍۢ ٨ وَجَآءَ فِرْعَوْنُ وَمَن قَبْلَهُۥ وَٱلْمُؤْتَفِكَـٰتُ بِٱلْخَاطِئَةِ ٩ فَعَصَوْا۟ رَسُولَ رَبِّهِمْ فَأَخَذَهُمْ أَخْذَةًۭ رَّابِيَةً ١٠</p>
+    </div>
+    <audio controls>
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_1_to_10.opus" type="audio/ogg">
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_1_to_10.mp3" type="audio/mpeg">
+        آپ کا براؤزر آڈیو کو سپورٹ نہیں کرتا۔
+    </audio>
+</div>
+
+<!-- Lesson 2: Ayat 11-24 -->
+<div class="ayat-box">
+    <h3 class="ayat-range">سورۃ الحاقہ آیات 11 تا 24</h3>
+    <p class="bismillah">أَعُوذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ</p>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">گزشتہ سبق</h3>
+        <p style="color: #555;">(سورۃ الحاقہ آیات 1 تا 10)</p>
+        <p class="lesson old">ٱلْحَآقَّةُ ١ مَا ٱلْحَآقَّةُ ٢ وَمَآ أَدْرَىٰكَ مَا ٱلْحَآقَّةُ ٣ كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ ٤ فَأَمَّا ثَمُودُ فَأُهْلِكُوا۟ بِٱلطَّاغِيَةِ ٥ وَأَمَّا عَادٌۭ فَأُهْلِكُوا۟ بِرِيحٍۢ صَرْصَرٍ عَاتِيَةٍۢ ٦ سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍۢ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومًۭا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍۢ ٧ فَهَلْ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٍۢ ٨ وَجَآءَ فِرْعَوْنُ وَمَن قَبْلَهُۥ وَٱلْمُؤْتَفِكَـٰتُ بِٱلْخَاطِئَةِ ٩ فَعَصَوْا۟ رَسُولَ رَبِّهِمْ فَأَخَذَهُمْ أَخْذَةًۭ رَّابِيَةً ١٠</p>
+    </div>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">نیا سبق</h3>
+        <p class="lesson new">إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَـٰكُمْ فِى ٱلْجَارِيَةِ ١١ لِنَجْعَلَهَا لَكُمْ تَذْكِرَةًۭ وَتَعِيَهَآ أُذُنٌۭ وَٰعِيَةٌۭ ١٢ فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌۭ وَٰحِدَةٌۭ ١٣ وَحُمِلَتِ ٱلْأَرْضُ وَٱلْجِبَالُ فَدُكَّتَا دَكَّةًۭ وَٰحِدَةًۭ ١٤ فَيَوْمَئِذٍۢ وَقَعَتِ ٱلْوَاقِعَةُ ١٥ وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوْمَئِذٍۢ وَاهِيَةٌۭ ١٦ وَٱلْمَلَكُ عَلَىٰٓ أَرْجَآئِهَا ۚ وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍۢ ثَمَـٰنِيَةٌۭ ١٧ يَوْمَئِذٍۢ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌۭ ١٨ فَأَمَّا مَنْ أُوتِىَ كِتَـٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقْرَءُوا۟ كِتَـٰبِيَهْ ١٩ إِنِّى ظَنَنتُ أَنِّى مُلَـٰقٍ حِسَابِيَهْ ٢٠ فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ ٢١ فِى جَنَّةٍ عَالِيَةٍۢ ٢٢ قُطُوفُهَا دَانِيَةٌۭ ٢٣ كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَآ أَسْلَفْتُمْ فِى ٱلْأَيَّامِ ٱلْخَالِيَةِ ٢٤</p>
+    </div>
+    <audio controls>
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_11_to_24.opus" type="audio/ogg">
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_11_to_24.mp3" type="audio/mpeg">
+        آپ کا براؤزر آڈیو کو سپورٹ نہیں کرتا۔
+    </audio>
+</div>
+
+<!-- Lesson 3: Ayat 25-37 -->
+<div class="ayat-box">
+    <h3 class="ayat-range">سورۃ الحاقہ آیات 25 تا 37</h3>
+    <p class="bismillah">أَعُوذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ</p>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">گزشتہ سبق</h3>
+        <p style="color: #555;">(سورۃ الحاقہ آیات 11 تا 24)</p>
+        <p class="lesson old">إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَـٰكُمْ فِى ٱلْجَارِيَةِ ١١ لِنَجْعَلَهَا لَكُمْ تَذْكِرَةًۭ وَتَعِيَهَآ أُذُنٌۭ وَٰعِيَةٌۭ ١٢ فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌۭ وَٰحِدَةٌۭ ١٣ وَحُمِلَتِ ٱلْأَرْضُ وَٱلْجِبَالُ فَدُكَّتَا دَكَّةًۭ وَٰحِدَةًۭ ١٤ فَيَوْمَئِذٍۢ وَقَعَتِ ٱلْوَاقِعَةُ ١٥ وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوْمَئِذٍۢ وَاهِيَةٌۭ ١٦ وَٱلْمَلَكُ عَلَىٰٓ أَرْجَآئِهَا ۚ وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍۢ ثَمَـٰنِيَةٌۭ ١٧ يَوْمَئِذٍۢ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌۭ ١٨ فَأَمَّا مَنْ أُوتِىَ كِتَـٰبَهُۥ بِيَمِينِهِۦ فَيَقُولُ هَآؤُمُ ٱقْرَءُوا۟ كِتَـٰبِيَهْ ١٩ إِنِّى ظَنَنتُ أَنِّى مُلَـٰقٍ حِسَابِيَهْ ٢٠ فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ ٢١ فِى جَنَّةٍ عَالِيَةٍۢ ٢٢ قُطُوفُهَا دَانِيَةٌۭ ٢٣ كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَآ أَسْلَفْتُمْ فِى ٱلْأَيَّامِ ٱلْخَالِيَةِ ٢٤</p>
+    </div>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">نیا سبق</h3>
+        <p class="lesson new">وَأَمَّا مَنْ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيْتَنِى لَمْ أُوتَ كِتَـٰبِيَهْ ٢٥ وَلَمْ أَدْرِ مَا حِسَابِيَهْ ٢٦ يَـٰلَيْتَهَا كَانَتِ ٱلْقَاضِيَةَ ٢٧ مَآ أَغْنَىٰ عَنِّى مَالِيَهْ ٢٨ هَلَكَ عَنِّى سُلْطَـٰنِيَهْ ٢٩ خُذُوهُ فَغُلُّوهُ ٣٠ ثُمَّ ٱلْجَحِيمَ صَلُّوهُ ٣١ ثُمَّ فِى سِلْسِلَةٍۢ ذَرْعُهَا سَبْعُونَ ذِرَاعًۭا فَٱسْلُكُوهُ ٣٢ إِنَّهُۥ كَانَ لَا يُؤْمِنُ بِٱللَّهِ ٱلْعَظِيمِ ٣٣ وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ ٣٤ فَلَيْسَ لَهُ ٱلْيَوْمَ هَـٰهُنَا حَمِيمٌۭ ٣٥ وَلَا طَعَامٌ إِلَّا مِنْ غِسْلِينٍۢ ٣٦ لَّا يَأْكُلُهُۥٓ إِلَّا ٱلْخَـٰطِـُٔونَ ٣٧</p>
+    </div>
+    <audio controls>
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_25_to_37.opus" type="audio/ogg">
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_25_to_37.mp3" type="audio/mpeg">
+        آپ کا براؤزر آڈیو کو سپورٹ نہیں کرتا۔
+    </audio>
+</div>
+
+<!-- Lesson 4: Ayat 38-52 -->
+<div class="ayat-box">
+    <h3 class="ayat-range">سورۃ الحاقہ آیات 38 تا 52</h3>
+    <p class="bismillah">أَعُوذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ</p>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">گزشتہ سبق</h3>
+        <p style="color: #555;">(سورۃ الحاقہ آیات 25 تا 37)</p>
+        <p class="lesson old">وَأَمَّا مَنْ أُوتِىَ كِتَـٰبَهُۥ بِشِمَالِهِۦ فَيَقُولُ يَـٰلَيْتَنِى لَمْ أُوتَ كِتَـٰبِيَهْ ٢٥ وَلَمْ أَدْرِ مَا حِسَابِيَهْ ٢٦ يَـٰلَيْتَهَا كَانَتِ ٱلْقَاضِيَةَ ٢٧ مَآ أَغْنَىٰ عَنِّى مَالِيَهْ ٢٨ هَلَكَ عَنِّى سُلْطَـٰنِيَهْ ٢٩ خُذُوهُ فَغُلُّوهُ ٣٠ ثُمَّ ٱلْجَحِيمَ صَلُّوهُ ٣١ ثُمَّ فِى سِلْسِلَةٍۢ ذَرْعُهَا سَبْعُونَ ذِرَاعًۭا فَٱسْلُكُوهُ ٣٢ إِنَّهُۥ كَانَ لَا يُؤْمِنُ بِٱللَّهِ ٱلْعَظِيمِ ٣٣ وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ ٣٤ فَلَيْسَ لَهُ ٱلْيَوْمَ هَـٰهُنَا حَمِيمٌۭ ٣٥ وَلَا طَعَامٌ إِلَّا مِنْ غِسْلِينٍۢ ٣٦ لَّا يَأْكُلُهُۥٓ إِلَّا ٱلْخَـٰطِـُٔونَ ٣٧</p>
+    </div>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">نیا سبق</h3>
+        <p class="lesson new">فَلَآ أُقْسِمُ بِمَا تُبْصِرُونَ ٣٨ وَمَا لَا تُبْصِرُونَ ٣٩ إِنَّهُۥ لَقَوْلُ رَسُولٍۢ كَرِيمٍۢ ٤٠ وَمَا هُوَ بِقَوْلِ شَاعِرٍۢ ۚ قَلِيلًۭا مَّا تُؤْمِنُونَ ٤١ وَلَا بِقَوْلِ كَاهِنٍۢ ۚ قَلِيلًۭا مَّا تَذَكَّرُونَ ٤٢ تَنزِيلٌۭ مِّن رَّبِّ ٱلْعَـٰلَمِينَ ٤٣ وَلَوْ تَقَوَّلَ عَلَيْنَا بَعْضَ ٱلْأَقَاوِيلِ ٤٤ لَأَخَذْنَا مِنْهُ بِٱلْيَمِينِ ٤٥ ثُمَّ لَقَطَعْنَا مِنْهُ ٱلْوَتِينَ ٤٦ فَمَا مِنكُم مِّنْ أَحَدٍ عَنْهُ حَـٰجِزِينَ ٤٧ وَإِنَّهُۥ لَتَذْكِرَةٌۭ لِّلْمُتَّقِينَ ٤٨ وَإِنَّا لَنَعْلَمُ أَنَّ مِنكُم مُّكَذِّبِينَ ٤٩ وَإِنَّهُۥ لَحَسْرَةٌ عَلَى ٱلْكَـٰفِرِينَ ٥٠ وَإِنَّهُۥ لَحَقُّ ٱلْيَقِينِ ٥١ فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ ٥٢</p>
+    </div>
+    <audio controls>
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_38_to_52.opus" type="audio/ogg">
+        <source src="audio/surah_al-haqqah/Surah_Al-Haqqah_Ayat_38_to_52.mp3" type="audio/mpeg">
+        آپ کا براؤزر آڈیو کو سپورٹ نہیں کرتا۔
+    </audio>
+</div>
+            <div class="nav">
+                <a href="surah_al-qalam.html">⟵ پچھلا</a>
+                <a href="surah_al-maarij.html">اگلا ⟶</a>
+            </div>
+        </div>
+        <script>
+            function toggleDarkMode() {
+                document.body.classList.toggle('dark-mode');
+            }
+            function increaseFont(){ adjustFont(2); }
+            function decreaseFont(){ adjustFont(-2); }
+            function resetFont(){ document.documentElement.style.setProperty('--base-font','18px'); }
+            function adjustFont(delta){
+                const root = getComputedStyle(document.documentElement).getPropertyValue('--base-font').trim();
+                const current = parseInt(root) || 18;
+                const next = Math.min(28, Math.max(12, current + delta));
+                document.documentElement.style.setProperty('--base-font', next + 'px');
+            }
+            document.addEventListener('play', function(e){
+                let audios = document.getElementsByTagName('audio');
+                for(let i=0;i<audios.length;i++){
+                    if(audios[i] != e.target){ audios[i].pause(); }
+                }
+            }, true);
+        </script>
+        <footer style="background:#2e7d32; color:white; text-align:center; padding:12px; margin-top:30px;">
+            © 2025 درس القرآن | تمام حقوق محفوظ ہیں
+        </footer>
+    </body>
+</html>

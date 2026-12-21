@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="سورۃ المرسلات کا درس اور تشریح سنیں۔">
+        <meta name="keywords" content="Quran,Surah,Islamic,Audio,Text">
+        <meta name="author" content="Muhammad Saad">
+        <meta name="robots" content="index,follow">
+        <title>درس القرآن | سورۃ المرسلات</title>
+        <link rel="icon" href="favicon.ico" type="image/x-icon">
+        <meta property="og:type" content="website">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta http-equiv="Content-Language" content="ur">
+        <meta property="og:description" content="Listen and read Surah Al-Mursalat from the Quran.">
+        <meta property="og:image" content="images/surah-al-mursalat.jpg">
+        <meta property="og:url" content="https://saadtechworld-beep.github.io/dars-ul-quran/surah-al-mursalat.html">
+        <link rel="canonical" href="https://saadtechworld-beep.github.io/dars-ul-quran/surah-al-mursalat.html">
+        <meta name="theme-color" content="#ffffff">
+        <meta name="color-scheme" content="light dark">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New&display=swap" rel="stylesheet">
+        <style>
+            nav {
+                background: #2e7d32;
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                padding: 10px;
+            }
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin: 8px 15px;
+                font-weight: bold;
+                font-size: 16px;
+            }
+            nav a:hover {
+                text-decoration: underline;
+                color: #c8e6c9;
+            }
+            :root { --base-font: 18px; }
+            body {       
+                font-family: 'Scheherazade New', serif;
+                background: #f4f4f9;
+                margin: 0; padding: 0;
+                line-height: 1.8; color: #111;
+                font-size: var(--base-font);
+                transition: background 0.3s ease, color 0.3s ease;
+            }
+            header {
+                background: linear-gradient(135deg, #4CAF50, #2E7D32);
+                color: white; text-align: center;
+                padding: 20px; font-size: 28px; font-weight: bold;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            }
+            .container { max-width: 900px; margin: 20px auto; padding: 20px; }
+            .note {
+                background: #fff8e1; border: 1px solid #fbc02d;
+                color: #5d4037; padding: 12px 16px; margin: 18px auto;
+                border-radius: 10px; text-align: center; line-height: 1.6;
+            }
+            .ayat-box {
+                background: #fff; border: 1px solid #ddd; padding: 20px;
+                margin-bottom: 25px; border-radius: 12px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            }
+            .ayat-range {
+                font-weight: bold; font-size: 20px; color: #2E7D32;
+                margin-bottom: 10px; text-align: center;
+                background: #f9f2ec; padding: 5px 10px; display: inline-block;
+                border-radius: 6px; min-width: 140px;
+            }
+            .bismillah {
+                text-align: center; font-size: 24px;
+                font-weight: bold; color: #444; margin: 15px 0;
+            }
+            .lesson {
+                padding: 15px; margin: 15px 0; border-radius: 10px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+                font-size: 20px; line-height: 1.8;
+            }
+            .lesson.old { background-color: #fff4e6; border-right: 5px solid #ff9800; }
+            .lesson.new { background-color: #e8f5e9; border-right: 5px solid #4caf50; }
+            audio { display: block; margin: 15px auto; width: 100%; border-radius: 8px; }
+            .nav { text-align: center; margin: 30px 0; }
+            .nav a {
+                text-decoration: none; color: white; background: #2E7D32;
+                padding: 10px 20px; border-radius: 8px; margin: 0 10px;
+                display: inline-block; transition: background 0.3s ease, transform 0.2s ease;
+            }
+            .nav a:hover { background: #4CAF50; transform: translateY(-2px); }
+            .controls { text-align: center; margin: 15px 0; }
+            .controls button {
+                background: #2E7D32; color: white; border: none;
+                padding: 6px 12px; border-radius: 6px; margin: 0 5px;
+                cursor: pointer;
+            }
+            body.dark-mode { background: #121212; color: #eaeaea; }
+            body.dark-mode .ayat-box { background: #1f1f1f; border-color: #333; }
+            body.dark-mode .lesson.old { background-color: #3a2e25; border-right: 5px solid #ff9800; }
+            body.dark-mode .lesson.new { background-color: #234a2e; border-right: 5px solid #4caf50; }
+            body.dark-mode header { background: linear-gradient(135deg,#388e3c,#1b5e20); }
+            body.dark-mode .ayat-range { background: #2c2c2c; color: #a5d6a7; }
+            body.dark-mode .note { background:#333; color:#fff8e1; }
+            .dark-toggle {
+                position: fixed; top: 15px; left: 15px;
+                background: #2E7D32; color: white; border: none;
+                padding: 8px 12px; border-radius: 6px; cursor: pointer;
+                z-index: 1000;
+            }
+            .dark-toggle:hover { background: #4CAF50; }
+            @media (max-width: 600px) {
+                header { font-size: 20px; padding: 12px; }
+                .ayat-range { font-size: 16px; min-width: auto; padding: 4px 8px; }
+                .bismillah { font-size: 18px; }
+                .lesson { font-size: 16px; padding: 10px; }
+                audio { width: 100%; }
+                .container { padding: 10px; }
+            }
+            @media (min-width: 601px) and (max-width: 900px) {
+                header { font-size: 24px; }
+                .ayat-range { font-size: 18px; }
+                .lesson { font-size: 18px; }
+            }
+            @media (min-width: 901px) {
+                header { font-size: 28px; }
+                .container { max-width: 900px; }
+            }
+        </style>
+        <link rel="icon" type="image/png" href="favicon.png">
+    </head>
+    <body>
+        <button class="dark-toggle" onclick="toggleDarkMode()">🌙 ڈارک موڈ</button>
+        <nav>
+            <a href="index.html">مرکزی صفحہ</a>
+            <a href="index.html#about">ویب سائٹ کے بارے میں</a>
+            <a href="index.html#surahs">سورۃ</a>
+            <a href="index.html#contact">رابطہ</a>
+        </nav>
+        <header>سُوۡرَةُ المُرْسَلَات</header>
+        <div class="note">
+            <div style="display:inline-block; background:#e8f5e9; color:#1b5e20; padding:6px 12px; border-radius:8px; font-weight:700; margin-bottom:8px;">
+                تشریح: پشتو
+            </div>
+            🎧 آڈیو میں گزشتہ سبق کا مختصر خلاصہ اور نئے سبق کی تفصیل عربی آیات کے ساتھ شامل ہے۔
+        </div>
+        <div class="controls">
+            <button onclick="decreaseFont()">A-</button>
+            <button onclick="resetFont()">A</button>
+            <button onclick="increaseFont()">A+</button>
+        </div>
+        <div class="container">
+          <!-- Lesson 1: Ayat 1-19 -->
+<div class="ayat-box">
+    <h3 class="ayat-range">سورۃ المرسلات آیات 1 تا 19</h3>
+    <p class="bismillah">أَعُوذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ</p>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">گزشتہ سبق</h3>
+        <p style="color: #555;">(سورۃ الدہر آیات 22 تا 31)</p>
+        <p class="lesson old">إِنَّ هَـٰذَا كَانَ لَكُمْ جَزَآءًۭ وَكَانَ سَعْيُكُم مَّشْكُورًا ٢٢ إِنَّا نَحْنُ نَزَّلْنَا عَلَيْكَ ٱلْقُرْءَانَ تَنزِيلًۭا ٢٣ فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تُطِعْ مِنْهُمْ ءَاثِمًا أَوْ كَفُورًۭا ٢٤ وَٱذْكُرِ ٱسْمَ رَبِّكَ بُكْرَةًۭ وَأَصِيلًۭا ٢٥ وَمِنَ ٱلَّيْلِ فَٱسْجُدْ لَهُۥ وَسَبِّحْهُ لَيْلًۭا طَوِيلًا ٢٦ إِنَّ هَـٰٓؤُلَآءِ يُحِبُّونَ ٱلْعَاجِلَةَ وَيَذَرُونَ وَرَآءَهُمْ يَوْمًۭا ثَقِيلًۭا ٢٧ نَّحْنُ خَلَقْنَـٰهُمْ وَشَدَدْنَآ أَسْرَهُمْ ۖ وَإِذَا شِئْنَا بَدَّلْنَآ أَمْثَـٰلَهُمْ تَبْدِيلًا ٢٨ إِنَّ هَـٰذِهِۦ تَذْكِرَةٌۭ ۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ سَبِيلًۭا ٢٩ وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ ۚ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًۭا ٣٠ يُدْخِلُ مَن يَشَآءُ فِى رَحْمَتِهِۦ ۚ وَٱلظَّـٰلِمِينَ أَعَدَّ لَهُمْ عَذَابًا أَلِيمًۢا ٣١</p>
+    </div>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">نیا سبق</h3>
+        <p class="lesson new">وَٱلْمُرْسَلَـٰتِ عُرْفًۭا ١ فَٱلْعَـٰصِفَـٰتِ عَصْفًۭا ٢ وَٱلنَّـٰشِرَٰتِ نَشْرًۭا ٣ فَٱلْفَـٰرِقَـٰتِ فَرْقًۭا ٤ فَٱلْمُلْقِيَـٰتِ ذِكْرًا ٥ عُذْرًا أَوْ نُذْرًا ٦ إِنَّمَا تُوعَدُونَ لَوَٰقِعٌۭ ٧ فَإِذَا ٱلنُّجُومُ طُمِسَتْ ٨ وَإِذَا ٱلسَّمَآءُ فُرِجَتْ ٩ وَإِذَا ٱلْجِبَالُ نُسِفَتْ ١٠ وَإِذَا ٱلرُّسُلُ أُقِّتَتْ ١١ لِأَىِّ يَوْمٍ أُجِّلَتْ ١٢ لِيَوْمِ ٱلْفَصْلِ ١٣ وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ ١٤ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ١٥ أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ ١٦ ثُمَّ نُتْبِعُهُمُ ٱلْـَٔاخِرِينَ ١٧ كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ ١٨ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ١٩</p>
+    </div>
+    <audio controls>
+        <source src="audio/surah_al-mursalat/Surah_Al-Mursalat_Ayat_1_to_19.opus" type="audio/ogg">
+        <source src="audio/surah_al-mursalat/Surah_Al-Mursalat_Ayat_1_to_19.mp3" type="audio/mpeg">
+        آپ کا براؤزر آڈیو کو سپورٹ نہیں کرتا۔
+    </audio>
+</div>
+
+<!-- Lesson 2: Ayat 20-37 -->
+<div class="ayat-box">
+    <h3 class="ayat-range">سورۃ المرسلات آیات 20 تا 37</h3>
+    <p class="bismillah">أَعُوذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ</p>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">گزشتہ سبق</h3>
+        <p style="color: #555;">(سورۃ المرسلات آیات 1 تا 19)</p>
+        <p class="lesson old">وَٱلْمُرْسَلَـٰتِ عُرْفًۭا ١ فَٱلْعَـٰصِفَـٰتِ عَصْفًۭا ٢ وَٱلنَّـٰشِرَٰتِ نَشْرًۭا ٣ فَٱلْفَـٰرِقَـٰتِ فَرْقًۭا ٤ فَٱلْمُلْقِيَـٰتِ ذِكْرًا ٥ عُذْرًا أَوْ نُذْرًا ٦ إِنَّمَا تُوعَدُونَ لَوَٰقِعٌۭ ٧ فَإِذَا ٱلنُّجُومُ طُمِسَتْ ٨ وَإِذَا ٱلسَّمَآءُ فُرِجَتْ ٩ وَإِذَا ٱلْجِبَالُ نُسِفَتْ ١٠ وَإِذَا ٱلرُّسُلُ أُقِّتَتْ ١١ لِأَىِّ يَوْمٍ أُجِّلَتْ ١٢ لِيَوْمِ ٱلْفَصْلِ ١٣ وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ ١٤ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ١٥ أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ ١٦ ثُمَّ نُتْبِعُهُمُ ٱلْـَٔاخِرِينَ ١٧ كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ ١٨ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ١٩</p>
+    </div>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">نیا سبق</h3>
+        <p class="lesson new">أَلَمْ نَخْلُقكُّم مِّن مَّآءٍۢ مَّهِينٍۢ ٢٠ فَجَعَلْنَـٰهُ فِى قَرَارٍۢ مَّكِينٍ ٢١ إِلَىٰ قَدَرٍۢ مَّعْلُومٍۢ ٢٢ فَقَدَرْنَا فَنِعْمَ ٱلْقَـٰدِرُونَ ٢٣ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٢٤ أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا ٢٥ أَحْيَآءًۭ وَأَمْوَٰتًۭا ٢٦ وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَـٰمِخَـٰتٍۢ وَأَسْقَيْنَـٰكُم مَّآءً فُرَاتًۭا ٢٧ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٢٨ ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ ٢٩ ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّۢ ذِى ثَلَـٰثِ شُعَبٍۢ ٣٠ لَّا ظَلِيلٍۢ وَلَا يُغْنِى مِنَ ٱللَّهَبِ ٣١ إِنَّهَا تَرْمِى بِشَرَرٍۢ كَٱلْقَصْرِ ٣٢ كَأَنَّهُۥ جِمَـٰلَتٌۭ صُفْرٌۭ ٣٣ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٣٤ هَـٰذَا يَوْمُ لَا يَنطِقُونَ ٣٥ وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ ٣٦ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٣٧</p>
+    </div>
+    <audio controls>
+        <source src="audio/surah_al-mursalat/Surah_Al-Mursalat_Ayat_20_to_37.opus" type="audio/ogg">
+        <source src="audio/surah_al-mursalat/Surah_Al-Mursalat_Ayat_20_to_37.mp3" type="audio/mpeg">
+        آپ کا براؤزر آڈیو کو سپورٹ نہیں کرتا۔
+    </audio>
+</div>
+
+<!-- Lesson 3: Ayat 38-50 -->
+<div class="ayat-box">
+    <h3 class="ayat-range">سورۃ المرسلات آیات 38 تا 50</h3>
+    <p class="bismillah">أَعُوذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ</p>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">گزشتہ سبق</h3>
+        <p style="color: #555;">(سورۃ المرسلات آیات 20 تا 37)</p>
+        <p class="lesson old">أَلَمْ نَخْلُقكُّم مِّن مَّآءٍۢ مَّهِينٍۢ ٢٠ فَجَعَلْنَـٰهُ فِى قَرَارٍۢ مَّكِينٍ ٢١ إِلَىٰ قَدَرٍۢ مَّعْلُومٍۢ ٢٢ فَقَدَرْنَا فَنِعْمَ ٱلْقَـٰدِرُونَ ٢٣ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٢٤ أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا ٢٥ أَحْيَآءًۭ وَأَمْوَٰتًۭا ٢٦ وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَـٰمِخَـٰتٍۢ وَأَسْقَيْنَـٰكُم مَّآءً فُرَاتًۭا ٢٧ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٢٨ ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ ٢٩ ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّۢ ذِى ثَلَـٰثِ شُعَبٍۢ ٣٠ لَّا ظَلِيلٍۢ وَلَا يُغْنِى مِنَ ٱللَّهَبِ ٣١ إِنَّهَا تَرْمِى بِشَرَرٍۢ كَٱلْقَصْرِ ٣٢ كَأَنَّهُۥ جِمَـٰلَتٌۭ صُفْرٌۭ ٣٣ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٣٤ هَـٰذَا يَوْمُ لَا يَنطِقُونَ ٣٥ وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ ٣٦ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٣٧</p>
+    </div>
+    <p class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>
+    <div>
+        <h3 style="color: #1b5e20;">نیا سبق</h3>
+        <p class="lesson new">هَـٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَـٰكُمْ وَٱلْأَوَّلِينَ ٣٨ فَإِن كَانَ لَكُمْ كَيْدٌۭ فَكِيدُونِ ٣٩ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٤٠ إِنَّ ٱلْمُتَّقِينَ فِى ظِلَـٰلٍۢ وَعُيُونٍۢ ٤١ وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ ٤٢ كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ ٤٣ إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ ٤٤ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٤٥ كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ ٤٦ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٤٧ وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ ٤٨ وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ ٤٩ فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ ٥٠</p>
+    </div>
+    <audio controls>
+        <source src="audio/surah_al-mursalat/Surah_Al-Mursalat_Ayat_38_to_50.opus" type="audio/ogg">
+        <source src="audio/surah_al-mursalat/Surah_Al-Mursalat_Ayat_38_to_50.mp3" type="audio/mpeg">
+        آپ کا براؤزر آڈیو کو سپورٹ نہیں کرتا۔
+    </audio>
+</div>
+            <div class="nav">
+                <a href="surah_ad-dahr.html">⟵ پچھلا</a>
+                <a href="surah_an-naba.html">اگلا ⟶</a>
+            </div>
+        </div>
+        <script>
+            function toggleDarkMode() {
+                document.body.classList.toggle('dark-mode');
+            }
+            function increaseFont(){ adjustFont(2); }
+            function decreaseFont(){ adjustFont(-2); }
+            function resetFont(){ document.documentElement.style.setProperty('--base-font','18px'); }
+            function adjustFont(delta){
+                const root = getComputedStyle(document.documentElement).getPropertyValue('--base-font').trim();
+                const current = parseInt(root) || 18;
+                const next = Math.min(28, Math.max(12, current + delta));
+                document.documentElement.style.setProperty('--base-font', next + 'px');
+            }
+            document.addEventListener('play', function(e){
+                let audios = document.getElementsByTagName('audio');
+                for(let i=0;i<audios.length;i++){
+                    if(audios[i] != e.target){ audios[i].pause(); }
+                }
+            }, true);
+        </script>
+        <footer style="background:#2e7d32; color:white; text-align:center; padding:12px; margin-top:30px;">
+            © 2025 درس القرآن | تمام حقوق محفوظ ہیں
+        </footer>
+    </body>
+</html>
